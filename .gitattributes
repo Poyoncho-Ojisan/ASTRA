@@ -1,0 +1,4 @@
+* text=auto eol=lf
+ASTRA.command binary
+art/*.jpg binary
+Source/source.zsh -text
